@@ -16,13 +16,14 @@ My main focus is on Full Stack Development. I create modern and intuitive interf
 ### Tech Stacks:
 
 <div align="center">
-  <img src="https://image.shields.io/badge/HTML5-450746?style=for-the-badge&logo=html&logoColor=white" />
+  <img src="https://img.shields.io/badge/HTML5-450746?style=for-the-badge&logo=html&logoColor=white" />
   <img src="https://img.shields.io/badge/CSS-450746?style=for-the-badge&logo=css&logoColor=white" />
   <img src="https://img.shields.io/badge/JavaScript-450746?style=for-the-badge&logo=javascript&logoColor=white" />
-  <img src="https://img.shields.io/badge/TypeScript-450746?style=for-the-badge&logo=typescript&logoColor=white" />
   <img src="https://img.shields.io/badge/Java-450746?style=for-the-badge&logo=openjdk&logoColor=white" />
   <img src="https://img.shields.io/badge/Python-450746?style=for-the-badge&logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/Figma-450746?style=for-the-badge&logo=figma&logoColor=white" />
+  <img src="https://img.shields.io/badge/Canva-450746?style=for-the-badge&logo=canva&logoColor=white" />
+</div>
 </div>
 
 <br>
