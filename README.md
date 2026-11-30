@@ -1,8 +1,10 @@
-<img src="https://capsule-render.vercel.app/api type=waving&color=0:1B2540,100:6F95B8&height=220&section=header&text=Vitoria%20Cavallaro&fontSize=46&fontColor=F4EFE2&animation=fadeIn&fontAlignY=35&desc=Engenharia+de+Software,|, Desenvolvimento+Web&descAlignY=55&descSize=17&descColor=E9E2CF" width="100%"/>
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1B2540,100:6F95B8&height=220&section=header&text=Vit%C3%B3ria%20Cavallaro&fontSize=46&fontColor=F4EFE2&animation=fadeIn&fontAlignY=35&desc=Engenharia%20de%20Software%20%7C%20Desenvolvimento%20Web&descAlignY=55&descSize=17&descColor=E9E2CF" width="100%"/>
 
 <br/>
 
-<a href="https://github.com/Isabelladolima">
+<a href="https://github.com/vitoriacdev">
   <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=4F7399&center=true&vCenter=true&width=700&lines=Graduanda+em+Engenharia+de+Software;Desenvolvimento+Web;Sempre+aprendendo+algo+novo"/>
 </a>
 
