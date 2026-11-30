@@ -14,8 +14,10 @@
 
 ##  Sobre mim
 
-Hey, I'm Vitória! I'm 20 years old, based in Rio de Janeiro, and studying Software Engineering.
-My main focus is on Full Stack Development. I create modern and intuitive interfaces by combining the design side with tools like Figma, Canva, and Google Stitch, and the coding side using HTML, CSS, JavaScript, and TypeScript. Looking ahead, I also have a strong interest in stepping into the world of Game Development! <br>
+Oi, eu sou a Vitória! Tenho 20 anos, moro no Rio de Janeiro e estou cursando Engenharia de Software.
+Meu foco é o desenvolvimento Full Stack. Gosto de criar interfaces modernas e intuitivas, unindo o lado do design (Figma, Canva e Google Stitch) com o lado do código (HTML, CSS, JavaScript e TypeScript). Para mim, uma boa interface precisa ser bonita e fácil de usar.
+Também quero entrar na área de cibersegurança, principalmente no lado ofensivo (Red Team): entender como os sistemas são atacados para saber como protegê-los!
+Olhando para frente, também tenho muito interesse em entrar no mundo do desenvolvimento de jogos <br>
 
 ##  Tecnologias:
 
