@@ -40,9 +40,9 @@ My main focus is on Full Stack Development. I create modern and intuitive interf
 <br/>
 
 ![Status](https://img.shields.io/badge/Status-Em_desenvolvimento-6F95B8?style=flat-square&labelColor=1B2540)
-![Python](https://img.shields.io/badge/HTML-4F7399?style=flat-square&logo=html5&logoColor=F4EFE2&labelColor=1B2540)
-![FastAPI](https://img.shields.io/badge/CSS-4F7399?style=flat-square&logo=css&logoColor=F4EFE2&labelColor=1B2540)
-![JWT](https://img.shields.io/badge/JavaScript-4F7399?style=flat-square&logo=javascript&logoColor=F4EFE2&labelColor=1B2540)
+![HTML](https://img.shields.io/badge/HTML-4F7399?style=flat-square&logo=html5&logoColor=F4EFE2&labelColor=1B2540)
+![CSS](https://img.shields.io/badge/CSS-4F7399?style=flat-square&logo=css&logoColor=F4EFE2&labelColor=1B2540)
+![JavaScript](https://img.shields.io/badge/JavaScript-4F7399?style=flat-square&logo=javascript&logoColor=F4EFE2&labelColor=1B2540)
 
 <br/>
 
@@ -65,9 +65,11 @@ My main focus is on Full Stack Development. I create modern and intuitive interf
 
 <br/>
 
+- [ ] Criar a página inicial do pet shop (Patinhas & Cia) com navegação, produtos e serviços, ligada à tela de login
 - [ ] Validação dos campos com JavaScript
 - [ ] Deixar o layout responsivo (mobile)
 - [ ] Integrar com um back-end (autenticação)
+- [ ] Publicar no GitHub Pages
 
 </details>
 
