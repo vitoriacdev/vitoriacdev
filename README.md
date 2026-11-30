@@ -42,7 +42,6 @@ My main focus is on Full Stack Development. I create modern and intuitive interf
 ![Status](https://img.shields.io/badge/Status-Em_desenvolvimento-6F95B8?style=flat-square&labelColor=1B2540)
 ![HTML](https://img.shields.io/badge/HTML-4F7399?style=flat-square&logo=html5&logoColor=F4EFE2&labelColor=1B2540)
 ![CSS](https://img.shields.io/badge/CSS-4F7399?style=flat-square&logo=css&logoColor=F4EFE2&labelColor=1B2540)
-![JavaScript](https://img.shields.io/badge/JavaScript-4F7399?style=flat-square&logo=javascript&logoColor=F4EFE2&labelColor=1B2540)
 
 <br/>
 
