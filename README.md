@@ -1,46 +1,114 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=112&color=450746&section=header"/>
+<img src="https://capsule-render.vercel.app/api type=waving&color=0:1B2540,100:6F95B8&height=220&section=header&text=Vitoria%20Cavallaro&fontSize=46&fontColor=F4EFE2&animation=fadeIn&fontAlignY=35&desc=Engenharia+de+Software,|, Desenvolvimento+Web&descAlignY=55&descSize=17&descColor=E9E2CF" width="100%"/>
 
+<br/>
 
-<div align="center" width="100%">
-<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&color=B565D9&width=900&size=22&center=true&lines=Hello,+my+name+is+Vitoria+Cavallaro!;I+am+a+Full+Stack+Developer;Welcome+to+my+profile!+💜" 
-  alt="Typing SVG" />
+<a href="https://github.com/Isabelladolima">
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=4F7399&center=true&vCenter=true&width=700&lines=Graduanda+em+Engenharia+de+Software;Desenvolvimento+Web;Sempre+aprendendo+algo+novo"/>
+</a>
+
 </div>
 
-<br>
+<br/>
 
-### About me:
+##  Sobre mim
 
 Hey, I'm Vitória! I'm 20 years old, based in Rio de Janeiro, and studying Software Engineering.
 My main focus is on Full Stack Development. I create modern and intuitive interfaces by combining the design side with tools like Figma, Canva, and Google Stitch, and the coding side using HTML, CSS, JavaScript, and TypeScript. Looking ahead, I also have a strong interest in stepping into the world of Game Development! <br>
 
-### Tech Stacks:
+##  Tecnologias:
 
 <div align="center">
-  <img src="https://img.shields.io/badge/HTML5-450746?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS-450746?style=for-the-badge&logo=css&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-450746?style=for-the-badge&logo=javascript&logoColor=white" />
-  <img src="https://img.shields.io/badge/Java-450746?style=for-the-badge&logo=openjdk&logoColor=white" />
-  <img src="https://img.shields.io/badge/Python-450746?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Figma-450746?style=for-the-badge&logo=figma&logoColor=white" />
-</div>
+  <img src="https://img.shields.io/badge/HTML5-6F95B8?style=for-the-badge&logo=html5&logoColor=white" />
+  <img src="https://img.shields.io/badge/CSS-6F95B8?style=for-the-badge&logo=css&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-6F95B8?style=for-the-badge&logo=javascript&logoColor=white" />
+  <img src="https://img.shields.io/badge/Java-6F95B8?style=for-the-badge&logo=openjdk&logoColor=white" />
+  <img src="https://img.shields.io/badge/Python-6F95B8?style=for-the-badge&logo=python&logoColor=white" />
 </div>
 
 <br>
 
-### Socials:
+## Projeto em destaque
 
 <div align="center">
-  <a href="https://instagram.com/_vitoriacavallaro/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Instagram-450746?style=for-the-badge&logo=instagram&logoColor=white"/></a>
-  <a href="https://linkedin.com/in/vitoriacdev/"><img src="https://img.shields.io/badge/Linkedin-450746?style=for-the-badge&logo=linksys&logoColor=white"/></a>
-  <a href="https://discord.com/users/664635940056334337"><img src="https://img.shields.io/badge/Discord-450746?style=for-the-badge&logo=discord&logoColor=white"/></a>
-  <a href="mailto:contatovitoriacavallaro@gmail.com"><img src="https://img.shields.io/badge/EMail-450746?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-  <a href="https://vitoriacdev.github.io/portfoliovitoriacdev/"><img src="https://img.shields.io/badge/Portfolio-450746?style=for-the-badge&logo=pandora&logoColor=white"/></a>
+
+<a href="https://github.com/vitoriacdev/pagelogin_petshop">
+  <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=vitoriacdev&repo=login_petshop&theme=default&bg_color=E9E2CF&title_color=1B2540&icon_color=4F7399&text_color=3A3028&border_color=C9BEA3" width="50%" alt="Vingadores: Doomsday API"/>
+</a>
+
+<br/>
+
+![Status](https://img.shields.io/badge/Status-Em_desenvolvimento-6F95B8?style=flat-square&labelColor=1B2540)
+![Python](https://img.shields.io/badge/HTML-4F7399?style=flat-square&logo=html5&logoColor=F4EFE2&labelColor=1B2540)
+![FastAPI](https://img.shields.io/badge/CSS-4F7399?style=flat-square&logo=css&logoColor=F4EFE2&labelColor=1B2540)
+![JWT](https://img.shields.io/badge/JavaScript-4F7399?style=flat-square&logo=javascript&logoColor=F4EFE2&labelColor=1B2540)
+
+<br/>
+
+<details>
+<summary><b>O que já foi construído</b></summary>
+
+<br/>
+
+| Tela | Descrição |
+|---|---|
+| Login | Formulário com e-mail e senha |
+| Cadastro | Formulário de criação de conta |
+| Visual | Tema pet shop (Patinhas & Cia) com paleta própria |
+| Estilo | CSS separado do HTML, com estados de foco e hover |
+
+</details>
+
+<details>
+<summary><b>Próximos passos</b></summary>
+
+<br/>
+
+- [ ] Validação dos campos com JavaScript
+- [ ] Deixar o layout responsivo (mobile)
+- [ ] Integrar com um back-end (autenticação)
+
+</details>
+
 </div>
 
-<br> 
+<br/>
+
+
+## GitHub Stats
 
 <div align="center">
-  <sub>made with by @vitoriacdev</sub>
+
+<table>
+<tr>
+<td width="50%">
+<img src="https://github-readme-stats-fast.vercel.app/api?username=vitoriacdev&show_icons=true&hide_rank=true&theme=default&bg_color=E9E2CF&title_color=1B2540&icon_color=4F7399&text_color=3A3028&border_color=C9BEA3&count_private=true" width="100%"/>
+</td>
+<td width="50%">
+<img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=vitoriacdev&layout=compact&theme=default&bg_color=E9E2CF&title_color=1B2540&text_color=3A3028&border_color=C9BEA3&langs_count=8" width="100%"/>
+</td>
+</tr>
+</table>
+
 </div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=112&color=450746&section=footer"/>
+<br/>
+
+## Redes sociais
+
+<div align="center">
+  <a href="https://instagram.com/_vitoriacavallaro/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Instagram-1B2540?style=for-the-badge&logo=instagram&logoColor=white"/></a>
+  <a href="https://linkedin.com/in/vitoriacdev/"><img src="https://img.shields.io/badge/Linkedin-1B2540?style=for-the-badge&logo=linksys&logoColor=white"/></a>
+  <a href="https://discord.com/users/664635940056334337"><img src="https://img.shields.io/badge/Discord-1B2540?style=for-the-badge&logo=discord&logoColor=white"/></a>
+  <a href="mailto:contatovitoriacavallaro@gmail.com"><img src="https://img.shields.io/badge/EMail-1B2540?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+  <a href="https://vitoriacdev.github.io/portfoliovitoriacdev/"><img src="https://img.shields.io/badge/Portfolio-1B2540?style=for-the-badge&logo=pandora&logoColor=white"/></a>
+</div>
+
+<br/>
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1B2540,100:6F95B8&height=120&section=footer"/>
+
+<sub>Feito por Vitória Cavallaro</sub>
+
+</div>
