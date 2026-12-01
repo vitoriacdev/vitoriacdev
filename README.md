@@ -36,10 +36,10 @@ Olhando para frente, também tenho muito interesse em entrar no mundo do desenvo
 ##  Ferramentas:
 
 <div align="center">
-  <img src="https://img.shields.io/badge/VSCODE-6F95B8?style=for-the-badge&logo=vscode&logoColor=white" />
+  <img src="https://img.shields.io/badge/vscode-6F95B8?style=for-the-badge&logo=vscode&logoColor=white" />
   <img src="https://img.shields.io/badge/IntellijIDEA-6F95B8?style=for-the-badge&logo=intellijidea&logoColor=white" />
   <img src="https://img.shields.io/badge/figma-6F95B8?style=for-the-badge&logo=figma&logoColor=white" />
-  <img src="https://img.shields.io/badge/windows11-6F95B8?style=for-the-badge&logo=windows11&logoColor=white" />
+  <img src="https://img.shields.io/badge/windows11-6F95B8?style=for-the-badge&logo=windows&logoColor=white" />
   <img src="https://img.shields.io/badge/linux-6F95B8?style=for-the-badge&logo=linux&logoColor=white" />
 </div>
 
