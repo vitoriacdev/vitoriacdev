@@ -36,11 +36,12 @@ Olhando para frente, também tenho muito interesse em entrar no mundo do desenvo
 ##  Ferramentas:
 
 <div align="center">
-  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
-  <img src="https://img.shields.io/badge/IntelliJ%20IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white" />
-  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" />
-  <img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white" />
-  <img src="https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white" />
+  <img src="https://img.shields.io/badge/vscode-6F95B8?style=for-the-badge&logo=vscode&logoColor=white" />
+  <img src="https://img.shields.io/badge/IntellijIDEA-6F95B8?style=for-the-badge&logo=intellijidea&logoColor=white" />
+  <img src="https://img.shields.io/badge/figma-6F95B8?style=for-the-badge&logo=figma&logoColor=white" />
+  <img src="https://img.shields.io/badge/canva-6F95B8?style=for-the-badge&logo=canva&logoColor=white" />
+  <img src="https://img.shields.io/badge/windowns-6F95B8?style=for-the-badge&logo=windowns&logoColor=white" />
+  <img src="https://img.shields.io/badge/linux-6F95B8?style=for-the-badge&logo=linuxs&logoColor=white" />
 </div>
 
 <br>
