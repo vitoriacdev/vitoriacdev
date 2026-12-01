@@ -36,6 +36,7 @@ Olhando para frente, também tenho muito interesse em entrar no mundo do desenvo
 ##  Ferramentas:
 
 <div align="center">
+  <img src="https://img.shields.io/badge/git-6F95B8?style=for-the-badge&logo=git&logoColor=white" />
   <img src="https://img.shields.io/badge/vscode-6F95B8?style=for-the-badge&logo=vscode&logoColor=white" />
   <img src="https://img.shields.io/badge/IntellijIDEA-6F95B8?style=for-the-badge&logo=intellijidea&logoColor=white" />
   <img src="https://img.shields.io/badge/canva-6F95B8?style=for-the-badge&logo=canva&logoColor=white" />
