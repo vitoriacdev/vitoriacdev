@@ -36,11 +36,11 @@ Olhando para frente, também tenho muito interesse em entrar no mundo do desenvo
 ##  Ferramentas:
 
 <div align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" width="45" />
+  <img src="https://img.shields.io/badge/vscode-6F95B8?style=for-the-badge&logo=vscode&logoColor=white" />
   <img src="https://img.shields.io/badge/IntellijIDEA-6F95B8?style=for-the-badge&logo=intellijidea&logoColor=white" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/canva/canva-original.svg" width="45" />
+  <img src="https://img.shields.io/badge/canva-6F95B8?style=for-the-badge&logo=canva&logoColor=white" />
   <img src="https://img.shields.io/badge/figma-6F95B8?style=for-the-badge&logo=figma&logoColor=white" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/windows11/windows11-original.svg" width="45" />
+  <img src="https://img.shields.io/badge/windows-6F95B8?style=for-the-badge&logo=windows&logoColor=white" />
   <img src="https://img.shields.io/badge/linux-6F95B8?style=for-the-badge&logo=linux&logoColor=white" />
 </div>
 
