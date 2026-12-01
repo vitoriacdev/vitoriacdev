@@ -19,6 +19,8 @@ Meu foco é o desenvolvimento Full Stack. Gosto de criar interfaces modernas e i
 Também quero entrar na área de cibersegurança, principalmente no lado ofensivo (Red Team): entender como os sistemas são atacados para saber como protegê-los!
 Olhando para frente, também tenho muito interesse em entrar no mundo do desenvolvimento de jogos <br>
 
+<br>
+
 ##  Tecnologias:
 
 <div align="center">
@@ -27,6 +29,18 @@ Olhando para frente, também tenho muito interesse em entrar no mundo do desenvo
   <img src="https://img.shields.io/badge/JavaScript-6F95B8?style=for-the-badge&logo=javascript&logoColor=white" />
   <img src="https://img.shields.io/badge/Java-6F95B8?style=for-the-badge&logo=openjdk&logoColor=white" />
   <img src="https://img.shields.io/badge/Python-6F95B8?style=for-the-badge&logo=python&logoColor=white" />
+</div>
+
+<br>
+
+##  Ferramentas:
+
+<div align="center">
+  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
+  <img src="https://img.shields.io/badge/IntelliJ%20IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white" />
+  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" />
+  <img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white" />
+  <img src="https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white" />
 </div>
 
 <br>
