@@ -26,7 +26,6 @@ Olhando para frente, também tenho muito interesse em entrar no mundo do desenvo
 <div align="center">
   <img src="https://img.shields.io/badge/HTML5-1B2540?style=for-the-badge&logo=html5&logoColor=white" />
   <img src="https://img.shields.io/badge/CSS-1B2540?style=for-the-badge&logo=css&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-1B2540?style=for-the-badge&logo=javascript&logoColor=white" />
   <img src="https://img.shields.io/badge/Java-1B2540?style=for-the-badge&logo=openjdk&logoColor=white" />
   <img src="https://img.shields.io/badge/Python-1B2540?style=for-the-badge&logo=python&logoColor=white" />
 </div>
