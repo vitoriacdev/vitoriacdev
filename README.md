@@ -24,11 +24,11 @@ Olhando para frente, também tenho muito interesse em entrar no mundo do desenvo
 ##  Tecnologias:
 
 <div align="center">
-  <img src="https://img.shields.io/badge/HTML5-6F95B8?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS-6F95B8?style=for-the-badge&logo=css&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-6F95B8?style=for-the-badge&logo=javascript&logoColor=white" />
-  <img src="https://img.shields.io/badge/Java-6F95B8?style=for-the-badge&logo=openjdk&logoColor=white" />
-  <img src="https://img.shields.io/badge/Python-6F95B8?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/HTML5-1B2540?style=for-the-badge&logo=html5&logoColor=white" />
+  <img src="https://img.shields.io/badge/CSS-1B2540?style=for-the-badge&logo=css&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-1B2540?style=for-the-badge&logo=javascript&logoColor=white" />
+  <img src="https://img.shields.io/badge/Java-1B2540?style=for-the-badge&logo=openjdk&logoColor=white" />
+  <img src="https://img.shields.io/badge/Python-1B2540?style=for-the-badge&logo=python&logoColor=white" />
 </div>
 
 <br>
@@ -36,13 +36,13 @@ Olhando para frente, também tenho muito interesse em entrar no mundo do desenvo
 ##  Ferramentas:
 
 <div align="center">
-  <img src="https://img.shields.io/badge/git-6F95B8?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/vscode-6F95B8?style=for-the-badge&logo=vscode&logoColor=white" />
-  <img src="https://img.shields.io/badge/IntellijIDEA-6F95B8?style=for-the-badge&logo=intellijidea&logoColor=white" />
-  <img src="https://img.shields.io/badge/canva-6F95B8?style=for-the-badge&logo=canva&logoColor=white" />
-  <img src="https://img.shields.io/badge/figma-6F95B8?style=for-the-badge&logo=figma&logoColor=white" />
-  <img src="https://img.shields.io/badge/windows-6F95B8?style=for-the-badge&logo=windows&logoColor=white" />
-  <img src="https://img.shields.io/badge/linux-6F95B8?style=for-the-badge&logo=linux&logoColor=white" />
+  <img src="https://img.shields.io/badge/git-1B2540?style=for-the-badge&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/vscode-1B2540?style=for-the-badge&logo=vscode&logoColor=white" />
+  <img src="https://img.shields.io/badge/IntellijIDEA-1B2540?style=for-the-badge&logo=intellijidea&logoColor=white" />
+  <img src="https://img.shields.io/badge/canva-1B2540?style=for-the-badge&logo=canva&logoColor=white" />
+  <img src="https://img.shields.io/badge/figma-1B2540?style=for-the-badge&logo=figma&logoColor=white" />
+  <img src="https://img.shields.io/badge/windows-1B2540?style=for-the-badge&logo=windows&logoColor=white" />
+  <img src="https://img.shields.io/badge/linux-1B2540?style=for-the-badge&logo=linux&logoColor=white" />
 </div>
 
 <br>
@@ -122,6 +122,7 @@ Olhando para frente, também tenho muito interesse em entrar no mundo do desenvo
   <a href="https://discord.com/users/664635940056334337"><img src="https://img.shields.io/badge/Discord-1B2540?style=for-the-badge&logo=discord&logoColor=white"/></a>
   <a href="mailto:contatovitoriacavallaro@gmail.com"><img src="https://img.shields.io/badge/EMail-1B2540?style=for-the-badge&logo=gmail&logoColor=white"/></a>
   <a href="https://vitoriacdev.github.io/portfoliovitoriacdev/"><img src="https://img.shields.io/badge/Portfolio-1B2540?style=for-the-badge&logo=pandora&logoColor=white"/></a>
+   <a href="https://www.credly.com/users/thamilly-vitoria-cavallaro-porto/edit/badges/credly"><img src="https://img.shields.io/badge/Credly-1B2540?style=for-the-badge&logo=credlu&logoColor=white"/></a>
 </div>
 
 <br/>
