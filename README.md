@@ -39,8 +39,6 @@ Olhando para frente, também tenho muito interesse em entrar no mundo do desenvo
   <img src="https://img.shields.io/badge/git-1B2540?style=for-the-badge&logo=git&logoColor=white" />
   <img src="https://img.shields.io/badge/vscode-1B2540?style=for-the-badge&logo=vscode&logoColor=white" />
   <img src="https://img.shields.io/badge/IntellijIDEA-1B2540?style=for-the-badge&logo=intellijidea&logoColor=white" />
-  <img src="https://img.shields.io/badge/canva-1B2540?style=for-the-badge&logo=canva&logoColor=white" />
-  <img src="https://img.shields.io/badge/figma-1B2540?style=for-the-badge&logo=figma&logoColor=white" />
   <img src="https://img.shields.io/badge/windows-1B2540?style=for-the-badge&logo=windows&logoColor=white" />
   <img src="https://img.shields.io/badge/linux-1B2540?style=for-the-badge&logo=linux&logoColor=white" />
   <img src="https://img.shields.io/badge/awsconnect-1B2540?style=for-the-badge&logo=connect&logoColor=white" />
