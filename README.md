@@ -14,10 +14,10 @@
 
 ##  Sobre mim
 
-Oi, eu sou a Vitória! Tenho 20 anos, moro no Rio de Janeiro e estou cursando Engenharia de Software.
-Meu foco é o desenvolvimento Full Stack. Gosto de criar interfaces modernas e intuitivas, unindo o lado do design (Figma, Canva e Google Stitch) com o lado do código (HTML, CSS, JavaScript e TypeScript). Para mim, uma boa interface precisa ser bonita e fácil de usar.
-Também quero entrar na área de cibersegurança, principalmente no lado ofensivo (Red Team): entender como os sistemas são atacados para saber como protegê-los!
-Olhando para frente, também tenho muito interesse em entrar no mundo do desenvolvimento de jogos <br>
+Oi, eu sou a Vitória! Moro no Rio de Janeiro e curso Engenharia de Software na Estácio (UNESA).
+Meu foco é o desenvolvimento **back-end com Java e Spring Boot**, e tenho interesse em
+**DevOps e Cloud**. Também gosto de criar interfaces com HTML, CSS e JavaScript.
+Estou em busca de uma oportunidade de **estágio ou posição júnior** para aplicar o que aprendo na prática.
 
 <br>
 
