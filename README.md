@@ -15,8 +15,8 @@
 ##  Sobre mim
 
 Oi, eu sou a Vitória! Moro no Rio de Janeiro e curso Engenharia de Software na Estácio (UNESA).
-Meu foco é o desenvolvimento **back-end com Java e Spring Boot**, e tenho interesse em
-**DevOps e Cloud**. Também gosto de criar interfaces com HTML, CSS e JavaScript.
+Meu foco é o desenvolvimento **back-end**, e tenho interesse em
+**Cibersegurança e a Comoutação em Nuvbem**.
 Estou em busca de uma oportunidade de **estágio ou posição júnior** para aplicar o que aprendo na prática.
 
 <br>
