@@ -55,7 +55,7 @@ Estou em busca de uma oportunidade de **estágio ou posição júnior** para apl
 
 <br/>
 
-![Status](https://img.shields.io/badge/Status-Em_desenvolvimento-6F95B8?style=flat-square&labelColor=1B2540)
+![Status](https://img.shields.io/badge/Status-Em_desenvolvimento-6F95B8?style=flat-square&labelColor=FFFFFF)
 ![HTML](https://img.shields.io/badge/HTML-4F7399?style=flat-square&logo=html5&logoColor=F4EFE2&labelColor=1B2540)
 ![CSS](https://img.shields.io/badge/CSS-4F7399?style=flat-square&logo=css&logoColor=F4EFE2&labelColor=1B2540)
 
@@ -115,12 +115,10 @@ Estou em busca de uma oportunidade de **estágio ou posição júnior** para apl
 ## Redes sociais
 
 <div align="center">
-  <a href="https://instagram.com/_vitoriacavallaro/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Instagram-1B2540?style=for-the-badge&logo=instagram&logoColor=white"/></a>
   <a href="https://linkedin.com/in/vitoriacdev/"><img src="https://img.shields.io/badge/Linkedin-1B2540?style=for-the-badge&logo=linksys&logoColor=white"/></a>
-  <a href="https://discord.com/users/664635940056334337"><img src="https://img.shields.io/badge/Discord-1B2540?style=for-the-badge&logo=discord&logoColor=white"/></a>
   <a href="mailto:contatovitoriacavallaro@gmail.com"><img src="https://img.shields.io/badge/EMail-1B2540?style=for-the-badge&logo=gmail&logoColor=white"/></a>
   <a href="https://vitoriacdev.github.io/portfoliovitoriacdev/"><img src="https://img.shields.io/badge/Portfolio-1B2540?style=for-the-badge&logo=pandora&logoColor=white"/></a>
-   <a href="https://www.credly.com/users/thamilly-vitoria-cavallaro-porto/edit/badges/credly"><img src="https://img.shields.io/badge/Credly-1B2540?style=for-the-badge&logo=credlu&logoColor=white"/></a>
+  <a href="https://www.credly.com/users/thamilly-vitoria-cavallaro-porto/edit/badges/credly"><img src="https://img.shields.io/badge/Credly-1B2540?style=for-the-badge&logo=credlu&logoColor=white"/></a>
 </div>
 
 <br/>
