@@ -15,7 +15,7 @@
 ##  Sobre mim
 
 Oi, eu sou a Vitória! Moro no Rio de Janeiro e curso Engenharia de Software na Estácio (UNESA).
-Meu foco é o desenvolvimento **back-end**, e tenho interesse em **Cibersegurança e a Computação em Nuvem**.
+Meu foco é o desenvolvimento **back-end**, e tenho interesse em **Cibersegurança e Computação em Nuvem**.
 Estou em busca de uma oportunidade de **estágio ou posição júnior** para aplicar o que aprendo na prática.
 
 <br>
