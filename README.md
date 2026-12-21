@@ -40,7 +40,6 @@ Estou em busca de uma oportunidade de **estágio ou posição júnior** para apl
   <img src="https://img.shields.io/badge/IntellijIDEA-1B2540?style=for-the-badge&logo=intellijidea&logoColor=white" />
   <img src="https://img.shields.io/badge/windows-1B2540?style=for-the-badge&logo=windows&logoColor=white" />
   <img src="https://img.shields.io/badge/linux-1B2540?style=for-the-badge&logo=linux&logoColor=white" />
-  <img src="https://img.shields.io/badge/awsconnect-1B2540?style=for-the-badge&logo=connect&logoColor=white" />
 </div>
 
 <br>
@@ -50,7 +49,7 @@ Estou em busca de uma oportunidade de **estágio ou posição júnior** para apl
 <div align="center">
 
 <a href="https://github.com/vitoriacdev/pagelogin_petshop">
-  <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=vitoriacdev&repo=pagelogin_petshop&theme=default&bg_color=E9E2CF&title_color=FFFFFF&icon_color=4F7399&text_color=3A3028&border_color=C9BEA3" width="50%" alt="Página de login Pet Shop"/>
+  <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=vitoriacdev&repo=pagelogin_petshop&theme=default&bg_color=FFFFFF&title_color=1B2540&icon_color=4F7399&text_color=3A3028&border_color=C9BEA3" width="50%" alt="Página de login Pet Shop"/>
 </a>
 
 <br/>
