@@ -99,10 +99,10 @@ Estou em busca de uma oportunidade de **estágio ou posição júnior** para apl
 <table>
 <tr>
 <td width="50%">
-<img src="https://github-readme-stats-fast.vercel.app/api?username=vitoriacdev&show_icons=true&hide_rank=true&theme=default&bg_color=E9E2CF&title_color=1B2540&icon_color=4F7399&text_color=3A3028&border_color=C9BEA3&count_private=true" width="100%"/>
+<img src="https://github-readme-stats-fast.vercel.app/api?username=vitoriacdev&show_icons=true&hide_rank=true&theme=default&bg_color=FFFFFF&title_color=1B2540&icon_color=4F7399&text_color=3A3028&border_color=C9BEA3&count_private=true" width="100%"/>
 </td>
 <td width="50%">
-<img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=vitoriacdev&layout=compact&theme=default&bg_color=E9E2CF&title_color=1B2540&text_color=3A3028&border_color=C9BEA3&langs_count=8" width="100%"/>
+<img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=vitoriacdev&layout=compact&theme=default&bg_color=FFFFFF&title_color=1B2540&text_color=3A3028&border_color=C9BEA3&langs_count=8" width="100%"/>
 </td>
 </tr>
 </table>
