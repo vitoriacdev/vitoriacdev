@@ -50,12 +50,12 @@ Estou em busca de uma oportunidade de **estágio ou posição júnior** para apl
 <div align="center">
 
 <a href="https://github.com/vitoriacdev/pagelogin_petshop">
-  <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=vitoriacdev&repo=pagelogin_petshop&theme=default&bg_color=E9E2CF&title_color=1B2540&icon_color=4F7399&text_color=3A3028&border_color=C9BEA3" width="50%" alt="Página de login Pet Shop"/>
+  <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=vitoriacdev&repo=pagelogin_petshop&theme=default&bg_color=E9E2CF&title_color=FFFFFF&icon_color=4F7399&text_color=3A3028&border_color=C9BEA3" width="50%" alt="Página de login Pet Shop"/>
 </a>
 
 <br/>
 
-![Status](https://img.shields.io/badge/Status-Em_desenvolvimento-6F95B8?style=flat-square&labelColor=FFFFFF)
+![Status](https://img.shields.io/badge/Status-Em_desenvolvimento-6F95B8?style=flat-square&labelColor=1B2540)
 ![HTML](https://img.shields.io/badge/HTML-4F7399?style=flat-square&logo=html5&logoColor=F4EFE2&labelColor=1B2540)
 ![CSS](https://img.shields.io/badge/CSS-4F7399?style=flat-square&logo=css&logoColor=F4EFE2&labelColor=1B2540)
 
