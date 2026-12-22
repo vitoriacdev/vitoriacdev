@@ -45,7 +45,7 @@ Estou em busca de uma oportunidade de **estágio ou posição júnior** para apl
   <img src="https://img.shields.io/badge/AWS-18263A?style=for-the-badge&logo=amazonaws&logoColor=D7B4C7" alt="AWS" />
 </p>
 
-## <img src="https://skillicons.dev/icons?i=vscode" width="26" alt="" /> Ferramentas
+## Ferramentas
 
 <p align="center">
   <img src="https://img.shields.io/badge/Git-18263A?style=for-the-badge&logo=git&logoColor=D7B4C7" alt="Git" />
