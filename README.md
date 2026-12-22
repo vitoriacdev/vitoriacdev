@@ -115,7 +115,6 @@ Estou em busca de uma oportunidade de **estágio ou posição júnior** para apl
 <div align="center">
   <a href="https://linkedin.com/in/vitoriacdev/"><img src="https://img.shields.io/badge/Linkedin-1B2540?style=for-the-badge&logo=linksys&logoColor=white"/></a>
   <a href="mailto:contatovitoriacavallaro@gmail.com"><img src="https://img.shields.io/badge/EMail-1B2540?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-  <a href="https://vitoriacdev.github.io/portfoliovitoriacdev/"><img src="https://img.shields.io/badge/Portfolio-1B2540?style=for-the-badge&logo=pandora&logoColor=white"/></a>
   <a href="https://www.credly.com/users/thamilly-vitoria-cavallaro-porto/edit/badges/credly"><img src="https://img.shields.io/badge/Credly-1B2540?style=for-the-badge&logo=credlu&logoColor=white"/></a>
 </div>
 
