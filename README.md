@@ -22,7 +22,7 @@
 
 ---
 
-## <img src="https://skillicons.dev/icons?i=github" width="26" alt="" /> Sobre mim
+## Sobre mim
 
 Oi, eu sou a **Vitória Cavallaro**! Moro no **Rio de Janeiro**, sou formada como **Tecnóloga em Segurança Pública** e curso **Engenharia de Software** na Estácio (UNESA).
 
@@ -30,15 +30,9 @@ Meu foco é o desenvolvimento **back-end**, com interesse em **Cibersegurança**
 
 Estou em busca de uma oportunidade de **estágio ou posição júnior** para aplicar o que aprendo na prática.
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Ciberseguran%C3%A7a-A96F91?style=for-the-badge&logo=shield&logoColor=white" alt="Cibersegurança" />
-  <img src="https://img.shields.io/badge/Cloud%20e%20Infraestrutura-18263A?style=for-the-badge&logo=amazonaws&logoColor=D7B4C7" alt="Cloud e Infraestrutura" />
-  <img src="https://img.shields.io/badge/Desenvolvimento%20de%20Software-A96F91?style=for-the-badge&logo=code&logoColor=white" alt="Desenvolvimento de Software" />
-</p>
-
 ---
 
-## <img src="https://skillicons.dev/icons?i=java" width="26" alt="" /> Tecnologias
+## Tecnologias
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=html,css,js,java,python,sql,spring,aws,linux,docker&perline=10" alt="HTML, CSS, JavaScript, Java, Python, SQL, Spring, AWS, Linux e Docker" />
@@ -73,49 +67,7 @@ Estou em busca de uma oportunidade de **estágio ou posição júnior** para apl
 
 ---
 
-## <img src="https://skillicons.dev/icons?i=html" width="26" alt="" /> Projeto em destaque
-
-### Patinhas & Cia — Pet Shop
-
-Página de login e cadastro de um pet shop, construída com HTML e CSS, com paleta visual própria e estados de foco e hover.
-
-<p>
-  <img src="https://img.shields.io/badge/Status-Em%20desenvolvimento-A96F91?style=flat-square" alt="Status: em desenvolvimento" />
-  <img src="https://img.shields.io/badge/HTML-18263A?style=flat-square&logo=html5&logoColor=D7B4C7" alt="HTML" />
-  <img src="https://img.shields.io/badge/CSS-18263A?style=flat-square&logo=css3&logoColor=D7B4C7" alt="CSS" />
-</p>
-
-**O que já foi construído**
-
-| Tela | Descrição |
-| --- | --- |
-| Login | Formulário com e-mail e senha |
-| Cadastro | Formulário de criação de conta |
-| Visual | Tema pet shop (Patinhas & Cia) com paleta própria |
-| Estilo | CSS separado do HTML, com estados de foco e hover |
-
-**Próximos passos**
-
-- Criar a página inicial do pet shop, com navegação, produtos e serviços
-- Validação dos campos com JavaScript
-- Layout responsivo (mobile)
-- Integração com back-end (autenticação)
-
----
-
-## <img src="https://skillicons.dev/icons?i=js" width="26" alt="" /> Portfólio
-
-O código do meu portfólio profissional está neste repositório, em construção:
-
-<p align="center">
-  <a href="https://github.com/vitoriacdev/portfoliovitoriacavallaro">
-    <img src="https://img.shields.io/badge/Portf%C3%B3lio%20%E2%80%94%20reposit%C3%B3rio-A96F91?style=for-the-badge&logo=github&logoColor=white" alt="Repositório do portfólio" />
-  </a>
-</p>
-
----
-
-## <img src="https://skillicons.dev/icons?i=github" width="26" alt="" /> GitHub Stats
+## GitHub Stats
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=vitoriacdev&show_icons=true&theme=transparent&hide_border=true&title_color=A96F91&icon_color=A96F91&text_color=D7B4C7&bg_color=0B1220" alt="Estatísticas do GitHub de Vitória Cavallaro" />
