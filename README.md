@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=1000&color=A96F91&center=true&vCenter=true&width=720&lines=Ciberseguran%C3%A7a;Cloud+e+Infraestrutura;Desenvolvimento+de+Software;seguran%C3%A7a+%C2%B7+nuvem+%C2%B7+c%C3%B3digo" alt="Cibersegurança, Cloud e Infraestrutura, Desenvolvimento de Software" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=1000&color=A96F91&center=true&vCenter=true&width=720&lines=Ciberseguran%C3%A7a;Cloud+e+Infraestrutura;Desenvolvimento+de+Software" alt="Cibersegurança, Cloud e Infraestrutura, Desenvolvimento de Software" />
 </p>
 
 <p align="center">
@@ -35,10 +35,6 @@ Estou em busca de uma oportunidade de **estágio ou posição júnior** para apl
 ## Tecnologias
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,java,python,sql,spring,aws,linux,docker&perline=10" alt="HTML, CSS, JavaScript, Java, Python, SQL, Spring, AWS, Linux e Docker" />
-</p>
-
-<p align="center">
   <img src="https://img.shields.io/badge/HTML5-18263A?style=for-the-badge&logo=html5&logoColor=D7B4C7" alt="HTML5" />
   <img src="https://img.shields.io/badge/CSS3-18263A?style=for-the-badge&logo=css3&logoColor=D7B4C7" alt="CSS3" />
   <img src="https://img.shields.io/badge/JavaScript-18263A?style=for-the-badge&logo=javascript&logoColor=D7B4C7" alt="JavaScript" />
@@ -50,10 +46,6 @@ Estou em busca de uma oportunidade de **estágio ou posição júnior** para apl
 </p>
 
 ## <img src="https://skillicons.dev/icons?i=vscode" width="26" alt="" /> Ferramentas
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,idea,windows,linux,docker&perline=7" alt="Git, GitHub, VS Code, IntelliJ IDEA, Windows, Linux e Docker" />
-</p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Git-18263A?style=for-the-badge&logo=git&logoColor=D7B4C7" alt="Git" />
@@ -77,7 +69,7 @@ Estou em busca de uma oportunidade de **estágio ou posição júnior** para apl
 ---
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:A96F91,55:18263A,100:0B1220&height=110&section=footer&text=seguran%C3%A7a%20%C2%B7%20nuvem%20%C2%B7%20c%C3%B3digo&fontSize=16&fontColor=D7B4C7&fontAlignY=72" alt="segurança, nuvem, código" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:A96F91,55:18263A,100:0B1220&height=110&section=footer" alt="segurança, nuvem, código" />
 </p>
 
 <p align="center"><sub>Feito por Vitória Cavallaro</sub></p>
