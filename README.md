@@ -49,7 +49,7 @@ Estou em busca de uma oportunidade de **estágio ou posição júnior** para apl
 
 <p align="center">
   <img src="https://img.shields.io/badge/Git-18263A?style=for-the-badge&logo=git&logoColor=D7B4C7" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-18263A?style=for-the-badge&logo=github&logoColor=D7B4C7" alt="GitHub" />
+  <img src="https://img.shields.io/badge/vercel-18263A?style=for-the-badge&logo=github&logoColor=D7B4C7" alt="Vercel" />
   <img src="https://img.shields.io/badge/VS%20Code-18263A?style=for-the-badge&logo=visualstudiocode&logoColor=D7B4C7" alt="VS Code" />
   <img src="https://img.shields.io/badge/IntelliJ%20IDEA-18263A?style=for-the-badge&logo=intellijidea&logoColor=D7B4C7" alt="IntelliJ IDEA" />
   <img src="https://img.shields.io/badge/Windows-18263A?style=for-the-badge&logo=windows&logoColor=D7B4C7" alt="Windows" />
